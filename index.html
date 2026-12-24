@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Therapeia Healthcare Ltd — trusted pharmacy care, wellness essentials and professional support.">
+  <meta name="theme-color" content="#0b6b55">
+  <title>Therapeia Healthcare Ltd | Care that puts you first</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement"><span class="dot"></span> Your health matters. Speak with a qualified pharmacy professional.</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Therapeia Healthcare home">
+      <span class="brand-mark">✚</span><span><b>therapeia</b><small>HEALTHCARE LTD</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav id="nav">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#products">Health essentials</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="header-cta" href="#contact">Get in touch <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span>✦</span> CARE YOU CAN COUNT ON</div>
+        <h1>Better health starts with <em>better care.</em></h1>
+        <p class="hero-lead">Thoughtful pharmacy care, everyday wellness essentials and clear guidance — with your wellbeing at the centre of everything we do.</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="#services">Explore our services <span>→</span></a><a class="text-link" href="#about">Discover Therapeia <span>↗</span></a></div>
+        <div class="trust-row"><div class="trust-icon">✓</div><p><b>Care first, always.</b><br><span>Professional support. Clear information. A human touch.</span></p></div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-photo"><img src="https://images.unsplash.com/photo-1576602976047-174e57a47881?auto=format&fit=crop&w=1200&q=85" alt="Bright, modern pharmacy interior" onerror="this.src='https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1200&q=85'"></div>
+        <div class="floating-card"><span class="float-icon">✚</span><div><b>Your wellbeing,</b><small>our priority.</small></div></div>
+        <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+      </div>
+      <div class="hero-bottom"><span>01 / 03</span><span class="line"></span><span>HEALTH • TRUST • WELLNESS</span></div>
+    </section>
+
+    <section class="intro-strip">
+      <div class="section-wrap strip-inner"><p>At Therapeia, healthcare is more than a transaction.</p><span>It is a commitment to people.</span></div>
+    </section>
+
+    <section class="section-wrap section" id="about">
+      <div class="section-heading"><div><div class="eyebrow">WHO WE ARE</div><h2>A pharmacy with <em>people at heart.</em></h2></div><p>We believe everyone deserves to feel informed, respected and supported when making decisions about their health.</p></div>
+      <div class="about-grid">
+        <div class="about-image"><img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1000&q=85" alt="Healthcare professional speaking with a patient"></div>
+        <div class="about-content"><span class="large-quote">“</span><h3>Care that listens. Guidance that empowers.</h3><p>Therapeia Healthcare Ltd is built around a simple idea: make access to pharmacy care feel reassuring, straightforward and personal.</p><p>Whether you are looking for everyday health essentials or need help understanding a pharmacy-related question, our aim is to point you in the right direction.</p><div class="values"><div><b>01</b><span>People-first care</span></div><div><b>02</b><span>Responsible guidance</span></div><div><b>03</b><span>Trust & transparency</span></div></div></div>
+      </div>
+    </section>
+
+    <section class="services-section" id="services"><div class="section-wrap section">
+      <div class="section-heading light"><div><div class="eyebrow">HOW WE CAN HELP</div><h2>Care for your <em>everyday.</em></h2></div><p>Explore the areas where our pharmacy team may be able to assist. Availability should be confirmed directly with the pharmacy.</p></div>
+      <div class="service-grid">
+        <article class="service-card"><span class="service-number">01</span><div class="service-symbol">✚</div><h3>Prescription support</h3><p>Help with prescription-related enquiries and guidance on the next steps.</p><a href="#contact">Make an enquiry <span>↗</span></a></article>
+        <article class="service-card"><span class="service-number">02</span><div class="service-symbol">♡</div><h3>Wellness essentials</h3><p>Everyday health and personal-care essentials for your wellbeing routine.</p><a href="#products">Explore categories <span>↗</span></a></article>
+        <article class="service-card"><span class="service-number">03</span><div class="service-symbol">☼</div><h3>Health information</h3><p>Speak to a qualified professional for reliable, responsible pharmacy guidance.</p><a href="#contact">Talk to our team <span>↗</span></a></article>
+      </div>
+    </div></section>
+
+    <section class="section-wrap section" id="products">
+      <div class="section-heading"><div><div class="eyebrow">HEALTH & WELLNESS</div><h2>Everyday essentials, <em>made simpler.</em></h2></div><p>Browse our areas of focus. Product availability, suitability and prices must be confirmed by the pharmacy.</p></div>
+      <div class="product-tools"><div class="searchbox"><span>⌕</span><input id="productSearch" type="search" placeholder="Search health categories..." aria-label="Search health categories"></div><div class="filter-pills" id="filters"><button class="active" data-filter="all">All</button><button data-filter="wellness">Wellness</button><button data-filter="personal">Personal care</button><button data-filter="family">Family care</button></div></div>
+      <div class="product-grid" id="productGrid">
+        <article class="product-card" data-category="wellness"><div class="product-visual visual-mint"><span>✦</span><small>WELLNESS</small></div><div class="product-info"><span class="product-tag">CATEGORY</span><h3>Vitamins & supplements</h3><p>Ask our pharmacy team about suitable options.</p><a href="#contact">Enquire <span>→</span></a></div></article>
+        <article class="product-card" data-category="personal"><div class="product-visual visual-peach"><span>◌</span><small>PERSONAL CARE</small></div><div class="product-info"><span class="product-tag">CATEGORY</span><h3>Personal care</h3><p>Everyday hygiene and personal-care essentials.</p><a href="#contact">Enquire <span>→</span></a></div></article>
+        <article class="product-card" data-category="family"><div class="product-visual visual-blue"><span>♡</span><small>FAMILY CARE</small></div><div class="product-info"><span class="product-tag">CATEGORY</span><h3>Family health</h3><p>Health and care essentials for the household.</p><a href="#contact">Enquire <span>→</span></a></div></article>
+        <article class="product-card" data-category="wellness"><div class="product-visual visual-lilac"><span>＋</span><small>WELLNESS</small></div><div class="product-info"><span class="product-tag">CATEGORY</span><h3>First-aid essentials</h3><p>Ask about basic first-aid and wound-care supplies.</p><a href="#contact">Enquire <span>→</span></a></div></article>
+      </div>
+      <p class="disclaimer">This website is for general information and enquiries. It does not provide diagnosis or replace advice from a qualified healthcare professional. Prescription medicines are supplied only in accordance with applicable laws and professional requirements.</p>
+    </section>
+
+    <section class="cta-band"><div class="section-wrap cta-inner"><div><div class="eyebrow">HERE WHEN YOU NEED US</div><h2>Have a question about your health essentials?</h2><p>Get in touch with Therapeia Healthcare Ltd.</p></div><a class="btn btn-white" href="#contact">Contact the pharmacy <span>↗</span></a></div></section>
+
+    <section class="section-wrap section contact-section" id="contact">
+      <div class="section-heading"><div><div class="eyebrow">LET'S CONNECT</div><h2>We're happy to <em>hear from you.</em></h2></div><p>Send an enquiry and the pharmacy team can follow up using the contact details you provide.</p></div>
+      <div class="contact-grid">
+        <div class="contact-details"><h3>Therapeia Healthcare Ltd</h3><p>Thoughtful pharmacy care for everyday wellbeing.</p><div class="contact-item"><span>✉</span><div><small>EMAIL</small><b>Contact details to be added</b></div></div><div class="contact-item"><span>⌖</span><div><small>LOCATION</small><b>Pharmacy address to be added</b></div></div><div class="contact-item"><span>◷</span><div><small>OPENING HOURS</small><b>Please contact the pharmacy</b></div></div><div class="social-note">Business contact information can be added before launch.</div></div>
+        <form id="contactForm" class="contact-form">
+          <div class="form-row"><label>Your name<input name="name" required placeholder="Full name"></label><label>Email address<input name="email" type="email" required placeholder="you@example.com"></label></div>
+          <label>What is your enquiry about?<select name="subject" required><option value="">Select a topic</option><option>Product availability</option><option>Prescription enquiry</option><option>Pharmacy services</option><option>General enquiry</option></select></label>
+          <label>Your message<textarea name="message" rows="4" required placeholder="Write your message here..."></textarea></label>
+          <button class="btn btn-primary" type="submit">Prepare email enquiry <span>→</span></button>
+          <p class="form-note" id="formNote">Your email app will open with your enquiry. The pharmacy email address must be configured before this form can send directly.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="section-wrap footer-main"><a class="brand brand-footer" href="#home"><span class="brand-mark">✚</span><span><b>therapeia</b><small>HEALTHCARE LTD</small></span></a><p>Care that puts people first.</p><div class="footer-links"><a href="#about">About</a><a href="#services">Services</a><a href="#products">Health essentials</a><a href="#contact">Contact</a></div></div><div class="section-wrap footer-bottom"><span>© <span id="year"></span> Therapeia Healthcare Ltd. All rights reserved.</span><span>General information only · Not a substitute for professional medical advice</span></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
